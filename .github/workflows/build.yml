@@ -20,11 +20,10 @@ jobs:
           gradle-version: 8.12
 
       - run: gradle build
-        working-directory: spawner-beacon-addon
 
       - uses: actions/upload-artifact@v4
         with:
           name: spawner-beacon-jar
           path: |
-            spawner-beacon-addon/build/libs/*.jar
-            !spawner-beacon-addon/build/libs/*-sources.jar
+            build/libs/*.jar
+            !build/libs/*-sources.jar
